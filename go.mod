@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/aquaproj/aqua/v2 v2.66.6
-	github.com/aquaproj/registry-tool v0.5.10
+	github.com/aquaproj/registry-tool v0.5.11
 	github.com/google/go-github/v93 v93.0.0
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/spf13/afero v1.16.1
