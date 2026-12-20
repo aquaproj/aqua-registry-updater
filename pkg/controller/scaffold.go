@@ -13,7 +13,7 @@ import (
 	genrg "github.com/aquaproj/registry-tool/pkg/generate-registry"
 	"github.com/spf13/afero"
 	"github.com/suzuki-shunsuke/go-exec/goexec"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 func (c *Controller) checkBranch(ctx context.Context, branch string) (f bool, e error) {
