@@ -3,7 +3,7 @@ module github.com/aquaproj/aqua-registry-updater
 go 1.27.5
 
 require (
-	github.com/aquaproj/aqua/v2 v2.66.6
+	github.com/aquaproj/aqua/v2 v2.66.7
 	github.com/aquaproj/registry-tool v0.5.11
 	github.com/google/go-github/v93 v93.0.0
 	github.com/opencontainers/image-spec v1.1.1
@@ -58,7 +58,7 @@ require (
 	github.com/suzuki-shunsuke/go-retryablehttp v0.7.8-2 // indirect
 	github.com/suzuki-shunsuke/go-revoke-github-access-token v0.0.2 // indirect
 	github.com/suzuki-shunsuke/urfave-cli-v3-util v0.2.4 // indirect
-	github.com/urfave/cli/v3 v3.15.2 // indirect
+	github.com/urfave/cli/v3 v3.16.0 // indirect
 	github.com/zalando/go-keyring v0.2.8 // indirect
 	golang.org/x/crypto v0.52.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
